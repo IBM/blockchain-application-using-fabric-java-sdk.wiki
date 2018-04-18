@@ -18,7 +18,7 @@ In a blockchain application, blockchain network works as a back-end and applicat
  
 # Author
 
-By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921), [Balaji Kadambi]
+By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
 
 # Code
 
