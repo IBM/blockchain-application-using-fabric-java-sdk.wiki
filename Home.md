@@ -47,10 +47,12 @@ In this pattern, you will learn how to begin the process of building a Hyperledg
 
 ![](https://github.com/IBM/blockchain-application-using-fabric-java-sdk/blob/master/images/architecture.png)
 
-1. Log in to IBM Cloud CLI and initialize IBM Cloud Container Service plugin.
-2. Set context for Kubernetes cluster using CLI and download Kubernetes configuration files. After downloading configuration files, set KUBECONFIG environment variable.
-3. Run script to deploy your hyperledger fabric network on Kubernetes cluster.
-4. Access Kubernetes dashboard.
+1. Generate the artifacts using cryptogen and configtx for peers and channel in network. Currently these are already generated and provided in the code repository to use as-is.
+2. Build the network using docker-compose and the generated artifacts.
+3. Use Fabric Java SDK APIs to work with and manage the network.
+    * Create and initialize the channel
+    * Install and instantiate the chaincode
+    * Perform invoke and query to test the network
 
 ## Included components
 
