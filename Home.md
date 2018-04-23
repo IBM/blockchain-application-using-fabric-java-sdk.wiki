@@ -45,7 +45,7 @@ In this pattern, you will learn how to begin the process of building a Hyperledg
 
 # Flow
 
-![]()
+![](https://github.com/IBM/blockchain-application-using-fabric-java-sdk/blob/master/images/architecture.png)
 
 1. Log in to IBM Cloud CLI and initialize IBM Cloud Container Service plugin.
 2. Set context for Kubernetes cluster using CLI and download Kubernetes configuration files. After downloading configuration files, set KUBECONFIG environment variable.
