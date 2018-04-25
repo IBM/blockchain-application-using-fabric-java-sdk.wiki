@@ -14,11 +14,11 @@ Blockchain
 
 # Introduction
 
-In a Blockchain solution, the Blockchain network works as a back-end with an application front-end to communicate with the network using a SDK. To set up the communication between front-end and back-end, Hyperledger community provides a number of SDKs for a variety of programming languages like NodeJS, Java, Python. This code pattern will focus on Fabric SDK Java APIs. The Fabric Java SDK helps facilitate Java applications to manage the lifecycle of Hyperledger channels and user chaincode. The SDK also provides a means to execute user chaincode, query blocks and transactions on the channel, and monitor events on the channel. This code pattern demonstrates how to create, deploy and test the network using Fabric SDK Java. 
+In a Blockchain solution, the Blockchain network works as a back-end with an application front-end to communicate with the network using a SDK. To set up the communication between front-end and back-end, Hyperledger Fabric community provides a number of SDKs for a variety of programming languages like NodeJS, Java, Python. This code pattern demonstrates how to create, deploy and work with the network using Hyperledger Fabric SDK Java 1.0. 
  
 # Author
 
-By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
+By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari), [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223/)
 
 # Code
 
@@ -38,9 +38,9 @@ Have you tried anytime to build a Hyperledger Fabric Java blockchain application
 
 Blockchain is a shared, immutable ledger for recording the history of transactions. Hyperledger is an open-source collaborative effort created to advance cross-industry blockchain technologies. Hyperledger Fabric is a blockchain framework implementation and one of the Hyperledger projects hosted by The Linux Foundation.  Hyperledger Fabric platform provides solutions for distributed ledger underpinned by a modular architecture delivering high degrees of confidentiality, resiliency, flexibility and scalability. 
 
-In a Blockchain solution, the Blockchain network works as a back-end with an application front-end to communicate with the network using a SDK. To set up the communication in java between front-end and back-end, Hyperledger Fabric provides Fabric SDK Java. The Fabric Java SDK provides a means to execute user chaincode, query blocks and transactions on the channel, and monitor events on the channel.  This code pattern demonstrates how to create, deploy and test the network using Fabric SDK Java. 
+In a blockchain solution, the blockchain network works as a back-end with an application front-end to communicate with the network using a SDK. To set up the communication in java between front-end and back-end, Hyperledger Fabric provides Fabric SDK Java. The Fabric Java SDK provides a means to execute user chaincode, query blocks and transactions on the channel, and monitor events on the channel.  This code pattern demonstrates how to create, deploy and work with the network using Hyperledger Fabric SDK Java 1.0. 
  
-In this pattern, you will learn how to begin the process of building a Hyperledger Fabric blockchain application using the Hyperledger Fabric Java SDK APIs. The Blockchain network is built using docker-compose. This pattern will provision a Hyperledger Fabric network consisting of two organizations, each maintaining two peer node, two certificate authorities for each peer and a solo ordering service. This pattern will demonstrate to create and initialize channel, install and instantiate chain code and perform invoke and query on your blockchain network.
+In this pattern, you will learn how to begin the process of building a Hyperledger Fabric blockchain application using the Hyperledger Fabric Java SDK 1.0. The blockchain network is built using docker-compose. This pattern will provision a Hyperledger Fabric 1.0 network consisting of two organizations, each maintaining two peer node, two certificate authorities for each peer and a solo ordering service. This pattern will demonstrate to create and initialize channel, install and instantiate chain code and perform invoke and query on your blockchain network.
  
 
 # Flow
@@ -49,7 +49,7 @@ In this pattern, you will learn how to begin the process of building a Hyperledg
 
 1. Generate the artifacts using cryptogen and configtx for peers and channel in network. Currently these are already generated and provided in the code repository to use as-is.
 2. Build the network using docker-compose and the generated artifacts.
-3. Use Fabric Java SDK APIs to work with and manage the network.
+3. Use Hyperledger Fabric Java SDK APIs to work with and manage the network.
     * Create and initialize the channel
     * Install and instantiate the chaincode
     * Perform invoke and query to test the network
@@ -76,16 +76,16 @@ Blockchain technologies present opportunities for disruptive innovation. It enab
 
 Organizations can leverage blockchain to augment existing business models, processes and systems, to drive greater efficiency and improve trust in existing business networks. So, how do organizations get started on this blockchain journey? More specifically, how to start writing blockchain applications. Our new code pattern ‘Create and deploy your Hyperledger Fabric Java SDK’ will help to get the process started.
 
-In a Blockchain soltuion, blockchain network works as a back-end, and an application front-end uses a SDK to communicate with the network. To set up the communication between front-end and back-end, Hyperledger Fabric provides a number of SDKs for a variety of programming languages like NodeJS, Java, Python. This code pattern will focus on Fabric SDK Java APIs. The Fabric Java SDK helps facilitate Java applications to manage the lifecycle of Hyperledger channels and user chaincode. The SDK also provides a means to execute user chaincode, query blocks and transactions on the channel, and monitor events on the channel.  This code pattern demonstrates how to create, deploy and test the network using Fabric SDK Java.
+In a Blockchain solution, blockchain network works as a back-end, and an application front-end uses a SDK to communicate with the network. To set up the communication between front-end and back-end, Hyperledger Fabric provides a number of SDKs for a variety of programming languages like NodeJS, Java, Python. This code pattern will focus on Hyperledger Fabric SDK Java APIs. The Hyperledger Fabric Java SDK helps facilitate Java applications to manage the lifecycle of Hyperledger channels and user chaincode. The SDK also provides a means to execute user chaincode, query blocks and transactions on the channel, and monitor events on the channel. This code pattern demonstrates how to create, deploy and test the network using Hyperledger Fabric SDK Java.
 
-The code pattern ‘Create and Deploy your blockchain network using Hyperledger Fabric Java SDK’  will start with building the blockchain network using docker-compose. It will help you to create and initialise channel, install and instantiate chain code and perform invoke and query on your blockchain network using Fabric Java SDK API.
+The code pattern ‘Create and Deploy your blockchain network using Hyperledger Fabric Java SDK’  will start with building the hyperledger fabric 1.0 network using docker-compose. It will help you to create and initialise channel, install and instantiate chain code and perform invoke and query on your blockchain network using Fabric Java SDK 1.0 APIs.
 
 The world of Blockchain technology is a very exciting one. So start exploring blockchain!
 
 # Links
 * [New to Blockchain](https://www.ibm.com/blockchain/what-is-blockchain.html)
-* [Read about Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/en/release/)
+* [Read about Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/en/release-1.0/)
 * [Create and deploy Blockchain Network using Fabric SDK for Node.js](https://developer.ibm.com/code/patterns/explore-hyperledger-fabric-through-a-complete-set-of-apis/)
-* [Manage your deployed Blockchain Network with Hyperledger Composer](https://hyperledger.github.io/composer/managing/managingindex)
+* [Manage your deployed Blockchain Network with Hyperledger Composer](https://hyperledger.github.io/composer/latest/managing/managingindex)
 
 
