@@ -30,7 +30,7 @@ N/A
 
 # Video
 
-TBD
+[![](http://img.youtube.com/vi/vCTabgkvfS0/0.jpg)](https://youtu.be/vCTabgkvfS0)]
 
 # Overview
 
